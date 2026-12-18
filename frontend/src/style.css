@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+:root{font-family:'DM Sans',sans-serif;color:#202b3c;background:#f4f6fa;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}body{margin:0}.shell{max-width:1120px;margin:0 auto;padding:42px 24px 28px}
+header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:28px;gap:20px}
+h1,h2{font-family:Manrope,sans-serif;margin:0;color:#172338}h1{font-size:34px;letter-spacing:-1px}h2{font-size:18px;margin-bottom:18px}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:1.8px;color:#64748b;margin:0 0 8px}.muted{color:#7a8799;font-size:13px;margin:7px 0 0;line-height:1.5}
+.month{font-size:12px;color:#66748a;display:grid;gap:7px}.month input{min-width:160px}
+input{font:inherit;border:1px solid #dce2eb;border-radius:8px;padding:10px 11px;background:#fff;color:#263348;min-width:0;width:100%;outline:none}
+input:focus{border-color:#547de8;box-shadow:0 0 0 3px #547de81c}
+label{font-size:12px;font-weight:600;color:#526176;display:grid;gap:7px}
+.notice{background:#eaf1ff;border:1px solid #d4e1ff;color:#294d9b;border-radius:9px;padding:11px 14px;margin-bottom:18px;font-size:13px;overflow-wrap:anywhere}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}.stat,.panel{background:#fff;border:1px solid #e8ecf2;border-radius:13px;box-shadow:0 3px 14px #24344b08}
+.stat{padding:17px 19px}.stat span{display:block;color:#778498;font-size:12px}.stat strong{display:block;font:800 25px Manrope,sans-serif;margin-top:7px;color:#1d2a40}.stat.alert strong{color:#c05a42}
+.grid{display:grid;gap:16px;margin-bottom:16px}.two{grid-template-columns:1fr 1fr}.panel{padding:21px;margin-bottom:16px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.wide{grid-column:span 2}
+button{border:0;border-radius:8px;padding:11px 16px;background:#315fd2;color:#fff;font:600 13px 'DM Sans';cursor:pointer;justify-self:start}
+button:hover{background:#244db6}button:disabled{opacity:.55;cursor:wait}.secondary{background:#edf2ff;color:#3155a6}.secondary:hover{background:#e0e9ff}
+.stack{display:grid;gap:13px;margin-top:16px}.sample{margin-top:18px;padding:12px;border-radius:8px;background:#f6f8fb;color:#718096;font:12px/1.8 monospace}
+.bar-list{display:grid;gap:16px}.bar-row>div:first-child{display:flex;justify-content:space-between;font-size:13px;margin-bottom:7px}.bar-row b,.rank-list b{font-weight:700;color:#34435a}.track{height:7px;border-radius:20px;background:#edf0f5;overflow:hidden}.track i{display:block;height:100%;border-radius:20px;background:#5e82e8}
+.rank-list{padding-left:22px;margin:0;display:grid;gap:15px}.rank-list li{padding-left:4px;font-size:13px}.rank-list li::marker{color:#8c9ab0;font-weight:700}.rank-list li span{display:inline-block;min-width:52%}
+.section-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:15px}.section-heading h2{margin-bottom:0}.pill{font-size:11px;color:#a34b36;background:#fff0eb;padding:6px 10px;border-radius:20px;font-weight:700;white-space:nowrap}
+.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:12px;text-align:left;white-space:nowrap}th{font-size:10px;text-transform:uppercase;letter-spacing:.7px;color:#8490a1;font-weight:700}td,th{padding:12px 11px;border-bottom:1px solid #edf0f4}td{color:#4c5a6d}tbody tr:last-child td{border-bottom:0}.anomaly-row{background:#fff8f5}.flag{color:#b34e36;background:#ffebe5;padding:4px 8px;border-radius:20px;font-size:10px;font-weight:700}.ok{color:#38836b;font-size:11px}
+.rule-form{display:grid;grid-template-columns:1fr 1fr auto;align-items:end;gap:12px}.rule-hint{font-size:11px;color:#8994a4;margin:15px 0 0}
+footer{text-align:center;color:#9aa4b2;font-size:11px;padding:8px 0 22px}
+@media(max-width:720px){.shell{padding:25px 14px}header{align-items:flex-start;flex-direction:column}h1{font-size:29px}.stats{grid-template-columns:1fr}.two{grid-template-columns:1fr}.rule-form{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.wide{grid-column:auto}.panel{padding:17px}}
