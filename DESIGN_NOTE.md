@@ -1,11 +1,13 @@
 # Design Note
 
-Vendor rules are stored separately and matched case-insensitively against normalized vendor names; unknown vendors fall back to `Other`.
-The same categorization service is used for manual entry and CSV import.
-An anomaly is flagged when its amount is strictly greater than three times the average of other expenses in its category.
-The current expense is excluded from its comparison average so it cannot inflate its own baseline.
-Expenses store the resolved category as a snapshot, while vendor rules remain independently editable.
-H2 stores expenses and vendor rules in memory, avoiding a separate database installation.
-CSV rows are validated independently, allowing valid rows to be imported while returning errors for invalid rows.
-Monthly category totals and top vendors use the selected month; anomaly reporting scans all expenses.
-The trade-off is that data disappears when the application restarts; persistent storage is not required for this assignment.
+1. **Rule-Based Categorization:** Implemented a vendor-to-category mapping stored in the database. Vendor names are normalized and matched case-insensitively. For example, Swiggy and Zomato are categorized as Food, while Uber is categorized as Transport. Unknown vendors are assigned to the Other category.
+
+2. **Anomaly Detection:** An expense is flagged as an anomaly if its amount exceeds 3 times the average amount of other expenses within the same category. The current expense is excluded from the average calculation to avoid influencing its own baseline.
+
+3. **Data Model:** Used two separate entities: `Expense` to store expense details (date, amount, vendor, category, and description), and `VendorCategoryRule` to maintain vendor-to-category mappings.
+
+4. **Database:** Used H2 in-memory relational database with Spring Data JPA to simplify setup and avoid requiring a separate database installation.
+
+5. **CSV Import:** Used Apache Commons CSV to parse uploaded files, validate individual rows, and save valid expense records while reporting invalid rows.
+
+6. **Trade-offs:** H2 was selected instead of PostgreSQL for easier setup and evaluation. Data is temporary and is lost when the application restarts. Authentication, pagination, and advanced fuzzy vendor matching were kept out of scope.
